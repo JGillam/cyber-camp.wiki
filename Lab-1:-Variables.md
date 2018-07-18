@@ -1,4 +1,3 @@
-# Exercise 1
 In this exercise we want to calculate the length of a nanostick, which is the distance light travels in one nanosecond as explained by [Grace Hopper](https://en.wikipedia.org/wiki/Grace_Hopper).
 
 To calculate this:
